@@ -1,0 +1,1 @@
+You can either use the WordPress Add Plugins wizard to upload the .zip file as a plug-in package or copy the individual .php files to your WordPress installation. Please reference WordPress [Documentation on Installing Plugins](https://codex.wordpress.org/Plugins_Add_New_Screen) for details.
